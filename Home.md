@@ -1,4 +1,3 @@
 MOJA FOTKA
 
-Moja fotka je spletna stran fotografskega studia.
-Na spletni strani lahko naročimo tiskanje fotografij.
+Moja fotka je spletna stran, ki omogoča naročanje tiskanja fotografij.
